@@ -1,0 +1,15 @@
+{
+  "_comentario": "Campanha RAPIDA (cerca de 35 segundos, as 7 classes): serve para conferir que a instalacao e os experimentos E2, E3 e E1 rodam e para ver o formato dos arquivos de saida. NAO reproduz o artigo: so 4 estagios (ate ~2 mil faces), 2 execucoes por classe e poucas repeticoes; os tempos medidos nao servem para conclusoes e o relatorio (python -m malha_hex.relatorio --dados resultados/rapida --so curto) sai com varias tabelas omitidas: ele so fica completo com a campanha do artigo (configs/artigo.json). Uso: python -m malha_hex.experimentos.campanha campanha --config configs/rapida.json",
+  "preset": "parcial",
+  "n_estagios": 4,
+  "R_exec": 2,
+  "n_exec3": 1,
+  "n_exec1": 1,
+  "so": "e2,e3,e1",
+  "R": 8,
+  "m": 2,
+  "k": 15,
+  "k_acessos": 50,
+  "saida": "resultados/rapida",
+  "tag": "Q"
+}

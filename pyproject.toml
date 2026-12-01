@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "malha_hex"
+version = "0.1.0"
+description = "Simplificação de malhas hexagonais em uma representação concisa: implementações, verificação de corretude e experimentos de desempenho"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "João Kongevold" }, { name = "Renato Mauro" }]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+numba = ["numpy", "numba"]
+
+[tool.setuptools.packages.find]
+include = ["malha_hex*"]

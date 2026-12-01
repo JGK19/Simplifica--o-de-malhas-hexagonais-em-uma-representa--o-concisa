@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Se você usar este código, cite o artigo."
+title: "Simplificação de malhas hexagonais em uma representação concisa (código)"
+type: software
+license: MIT
+authors:
+  - family-names: "Kongevold"
+    given-names: "João"
+    affiliation: "Centro Federal de Educação Tecnológica Celso Suckow da Fonseca (CEFET/RJ)"
+  - family-names: "Mauro"
+    given-names: "Renato"
+    affiliation: "Centro Federal de Educação Tecnológica Celso Suckow da Fonseca (CEFET/RJ)"
+# TODO (autor): conferir nomes/afiliações e adicionar DOI/URL do artigo.
+repository-code: "https://github.com/JGK19/Simplifica--o-de-malhas-hexagonais-em-uma-representa--o-concisa"

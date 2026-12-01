@@ -1,0 +1,1183 @@
+{
+ "ambiente": {
+  "data": "2026-11-30T23:29:47-03:00",
+  "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "implementacao": "CPython",
+  "so": "Windows-11-10.0.26200-SP0",
+  "maquina": "AMD64",
+  "processador": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+  "cpus": 16,
+  "numpy": "2.5.5",
+  "numba": "0.68.1",
+  "llvmlite": "0.50.0",
+  "pympler": null,
+  "gc_limiares": [
+   2000,
+   10,
+   10
+  ],
+  "carga_media_1_5_15min": null,
+  "sha1_arquivos": {
+   "__init__.py": "7cdb485634b212fa20dbf61f258cc7805b840a6b",
+   "pontilhada.py": "1ed420d13db480328fc8fc5fe214b7d2a6684971",
+   "slots.py": "3f4e5a6ab94c9b8c9898781f747f3f00b542cd74",
+   "byte.py": "e8e85441fc902f6da9b33c03a446b0c22a91f7a6",
+   "chave_inteira.py": "9dd2cc37680cf05e66ca0f46789fb22cc9ebac1c",
+   "chave_float.py": "132ee769373085fe7904cfc363ff8cca71a461a3",
+   "ordenada.py": "39e2243adea32d920052dc1ba826587688818059",
+   "crescimento.py": "6c7621886c86bfd854909a97e5716cd1c4aec8c1",
+   "sondas.py": "b59f2abf0555152bcf2f8ba53d8bbb06497c083c",
+   "contagem.py": "9e0a6e1c30b4a74f80f22e4340f6bc7eb0d27864",
+   "configuracao.py": "e12ba524a8a614635781e132d31865be3a2e10fd",
+   "e3_split_vs_simplify.py": "b48e63e1c79d989c6c441546d12626f14986ee20"
+  }
+ },
+ "dados": {
+  "meta": {
+   "config": {
+    "classe": "numba",
+    "N_base": 2,
+    "R": 8,
+    "L": 1.0,
+    "regime": "U",
+    "n_estagios": 4,
+    "max_ops": 20000,
+    "alvos_N": null,
+    "avanca_nivel": true,
+    "balancear": true,
+    "passadas_balanco": 4,
+    "ordem_candidatos": "aleatoria",
+    "kappa": 1.5,
+    "foco_modo": "centro",
+    "nivel_uniforme_antes_do_foco": 5,
+    "m": 2,
+    "k": 15,
+    "aquecimento": 1,
+    "gc_modo": "off",
+    "estrato": "hex",
+    "nivel_controle": 4,
+    "k_min_borda": 8,
+    "k_acessos": 50,
+    "variante_cache_fria": true,
+    "ablacao_lattice": true,
+    "ckpt_ops": 0,
+    "rastreia_memoria": true,
+    "log_dobrado": false,
+    "buffer_cache_mb": 128,
+    "aa_modo": "isolado",
+    "aa_N": null,
+    "ordem": "subida",
+    "estagio_unico": null,
+    "modo": "tempo",
+    "exec_id": 0,
+    "n_exec": 1,
+    "semente": 12345,
+    "limite_ram_gb": 6.0,
+    "saida": "C:\\Users\\jgkon\\Documents\\projects-programa\\Simplifica\u00e7\u00e3o de malhas hexagonais em uma representa\u00e7\u00e3o concisa- regra de rede, corretude e custo da cloud\\resultados\\rapida",
+    "tag": "Q",
+    "piloto": false
+   },
+   "parcial": false,
+   "motivo_parada": null,
+   "t_total_s": 2.720167398452759
+  },
+  "estagios": [
+   {
+    "N": 43,
+    "bytes_F": 8288,
+    "slots": 1024,
+    "carga": 0.0419921875,
+    "hist_escalas": {
+     "1": 21
+    },
+    "prof_max": 1,
+    "prof_media": 1.0,
+    "estagio": 0,
+    "nivel": 1,
+    "ops_feitas": 8,
+    "ops_forcadas": 0,
+    "parcial": false,
+    "esgotado": false,
+    "t_construcao_s": 0.03525160008575767,
+    "rss": 232792064,
+    "lotes": [
+     {
+      "k_efetivo": 15,
+      "ok": true,
+      "normal": {
+       "ns_split": 1845.3222666666668,
+       "ns_simplify": 1245.3222666666666,
+       "ns_split_frio": 3031.9889333333335,
+       "ns_split_quente": 658.6556,
+       "ns_simplify_frio": 1378.6555999999998,
+       "ns_simplify_quente": 1111.9889333333333
+      },
+      "abl": {
+       "ns_split": 1341.9889333333333,
+       "ns_simplify": 1031.9889333333333,
+       "ns_split_frio": 1991.9889333333333,
+       "ns_split_quente": 691.9889333333334,
+       "ns_simplify_frio": 1211.9889333333333,
+       "ns_simplify_quente": 851.9889333333334
+      },
+      "fria": {
+       "ns_split": 2005.3222666666666,
+       "ns_simplify": 1658.6555999999998,
+       "ns_split_frio": 2005.3222666666666,
+       "ns_split_quente": null,
+       "ns_simplify_frio": 1658.6555999999998,
+       "ns_simplify_quente": null
+      },
+      "bruto": {
+       "normal": [
+        {
+         "ns_split": 3031.9889333333335,
+         "ns_simplify": 1111.9889333333333,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 70,
+         "tipo": "A",
+         "ordem_fases": "split>simplify",
+         "t_split_ns": 45600,
+         "t_simplify_ns": 16800,
+         "custo_ns": 120.166,
+         "ns_split_frio": 3031.9889333333335,
+         "ns_split_quente": null,
+         "ns_simplify_frio": null,
+         "ns_simplify_quente": 1111.9889333333333
+        },
+        {
+         "ns_split": 658.6556,
+         "ns_simplify": 1378.6555999999998,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 70,
+         "tipo": "B",
+         "ordem_fases": "simplify>split",
+         "t_split_ns": 10000,
+         "t_simplify_ns": 20800,
+         "custo_ns": 120.166,
+         "ns_split_frio": null,
+         "ns_split_quente": 658.6556,
+         "ns_simplify_frio": 1378.6555999999998,
+         "ns_simplify_quente": null
+        }
+       ],
+       "abl": [
+        {
+         "ns_split": 1991.9889333333333,
+         "ns_simplify": 851.9889333333334,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 70,
+         "tipo": "A",
+         "ordem_fases": "split>simplify",
+         "t_split_ns": 30000,
+         "t_simplify_ns": 12900,
+         "custo_ns": 120.166,
+         "ns_split_frio": 1991.9889333333333,
+         "ns_split_quente": null,
+         "ns_simplify_frio": null,
+         "ns_simplify_quente": 851.9889333333334
+        },
+        {
+         "ns_split": 691.9889333333334,
+         "ns_simplify": 1211.9889333333333,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 70,
+         "tipo": "B",
+         "ordem_fases": "simplify>split",
+         "t_split_ns": 10500,
+         "t_simplify_ns": 18300,
+         "custo_ns": 120.166,
+         "ns_split_frio": null,
+         "ns_split_quente": 691.9889333333334,
+         "ns_simplify_frio": 1211.9889333333333,
+         "ns_simplify_quente": null
+        }
+       ],
+       "fria": {
+        "ns_split": 2005.3222666666666,
+        "ns_simplify": 1658.6555999999998,
+        "ok": true,
+        "k_efetivo": 15,
+        "recusados": 0,
+        "crescimento_F": 70,
+        "tipo": "A",
+        "ordem_fases": "split>simplify",
+        "t_split_ns": 30200,
+        "t_simplify_ns": 25000,
+        "custo_ns": 120.166,
+        "ns_split_frio": 2005.3222666666666,
+        "ns_split_quente": null,
+        "ns_simplify_frio": 1658.6555999999998,
+        "ns_simplify_quente": null
+       }
+      }
+     },
+     {
+      "k_efetivo": 15,
+      "ok": true,
+      "normal": {
+       "ns_split": 1151.9889333333333,
+       "ns_simplify": 1231.9889333333333,
+       "ns_split_frio": 1678.6555999999998,
+       "ns_split_quente": 625.3222666666667,
+       "ns_simplify_frio": 1611.9889333333333,
+       "ns_simplify_quente": 851.9889333333334
+      },
+      "abl": {
+       "ns_split": 1111.9889333333333,
+       "ns_simplify": 1198.6556,
+       "ns_split_frio": 1591.9889333333333,
+       "ns_split_quente": 631.9889333333334,
+       "ns_simplify_frio": 1471.9889333333333,
+       "ns_simplify_quente": 925.3222666666667
+      },
+      "fria": {
+       "ns_split": 1885.3222666666666,
+       "ns_simplify": 1678.6555999999998,
+       "ns_split_frio": 1885.3222666666666,
+       "ns_split_quente": null,
+       "ns_simplify_frio": 1678.6555999999998,
+       "ns_simplify_quente": null
+      },
+      "bruto": {
+       "normal": [
+        {
+         "ns_split": 625.3222666666667,
+         "ns_simplify": 1611.9889333333333,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 70,
+         "tipo": "B",
+         "ordem_fases": "simplify>split",
+         "t_split_ns": 9500,
+         "t_simplify_ns": 24300,
+         "custo_ns": 120.166,
+         "ns_split_frio": null,
+         "ns_split_quente": 625.3222666666667,
+         "ns_simplify_frio": 1611.9889333333333,
+         "ns_simplify_quente": null
+        },
+        {
+         "ns_split": 1678.6555999999998,
+         "ns_simplify": 851.9889333333334,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 70,
+         "tipo": "A",
+         "ordem_fases": "split>simplify",
+         "t_split_ns": 25300,
+         "t_simplify_ns": 12900,
+         "custo_ns": 120.166,
+         "ns_split_frio": 1678.6555999999998,
+         "ns_split_quente": null,
+         "ns_simplify_frio": null,
+         "ns_simplify_quente": 851.9889333333334
+        }
+       ],
+       "abl": [
+        {
+         "ns_split": 631.9889333333334,
+         "ns_simplify": 1471.9889333333333,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 70,
+         "tipo": "B",
+         "ordem_fases": "simplify>split",
+         "t_split_ns": 9600,
+         "t_simplify_ns": 22200,
+         "custo_ns": 120.166,
+         "ns_split_frio": null,
+         "ns_split_quente": 631.9889333333334,
+         "ns_simplify_frio": 1471.9889333333333,
+         "ns_simplify_quente": null
+        },
+        {
+         "ns_split": 1591.9889333333333,
+         "ns_simplify": 925.3222666666667,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 70,
+         "tipo": "A",
+         "ordem_fases": "split>simplify",
+         "t_split_ns": 24000,
+         "t_simplify_ns": 14000,
+         "custo_ns": 120.166,
+         "ns_split_frio": 1591.9889333333333,
+         "ns_split_quente": null,
+         "ns_simplify_frio": null,
+         "ns_simplify_quente": 925.3222666666667
+        }
+       ],
+       "fria": {
+        "ns_split": 1885.3222666666666,
+        "ns_simplify": 1678.6555999999998,
+        "ok": true,
+        "k_efetivo": 15,
+        "recusados": 0,
+        "crescimento_F": 70,
+        "tipo": "A",
+        "ordem_fases": "split>simplify",
+        "t_split_ns": 28400,
+        "t_simplify_ns": 25300,
+        "custo_ns": 120.166,
+        "ns_split_frio": 1885.3222666666666,
+        "ns_split_quente": null,
+        "ns_simplify_frio": 1678.6555999999998,
+        "ns_simplify_quente": null
+       }
+      }
+     }
+    ],
+    "estrutural": {
+     "split": {
+      "media": 17.533333333333335,
+      "max": 20,
+      "min": 16,
+      "n": 15
+     },
+     "simplify": {
+      "media": 37.53333333333333,
+      "max": 40,
+      "min": 36,
+      "n": 15
+     },
+     "k_efetivo": 15
+    }
+   },
+   {
+    "N": 139,
+    "bytes_F": 8288,
+    "slots": 1024,
+    "carga": 0.1357421875,
+    "hist_escalas": {
+     "2": 117
+    },
+    "prof_max": 2,
+    "prof_media": 2.0,
+    "estagio": 1,
+    "nivel": 2,
+    "ops_feitas": 43,
+    "ops_forcadas": 0,
+    "parcial": false,
+    "esgotado": false,
+    "t_construcao_s": 0.00039820000529289246,
+    "rss": 367636480,
+    "lotes": [
+     {
+      "k_efetivo": 15,
+      "ok": true,
+      "normal": {
+       "ns_split": 1258.6556,
+       "ns_simplify": 1108.6556,
+       "ns_split_frio": 1845.3222666666666,
+       "ns_split_quente": 671.9889333333334,
+       "ns_simplify_frio": 1431.9889333333333,
+       "ns_simplify_quente": 785.3222666666667
+      },
+      "abl": {
+       "ns_split": 1355.3222666666666,
+       "ns_simplify": 1358.6556,
+       "ns_split_frio": 1898.6555999999998,
+       "ns_split_quente": 811.9889333333334,
+       "ns_simplify_frio": 1805.3222666666666,
+       "ns_simplify_quente": 911.9889333333334
+      },
+      "fria": {
+       "ns_split": 4298.6556,
+       "ns_simplify": 1778.6555999999998,
+       "ns_split_frio": 4298.6556,
+       "ns_split_quente": null,
+       "ns_simplify_frio": 1778.6555999999998,
+       "ns_simplify_quente": null
+      },
+      "bruto": {
+       "normal": [
+        {
+         "ns_split": 1845.3222666666666,
+         "ns_simplify": 785.3222666666667,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 84,
+         "tipo": "A",
+         "ordem_fases": "split>simplify",
+         "t_split_ns": 27800,
+         "t_simplify_ns": 11900,
+         "custo_ns": 120.166,
+         "ns_split_frio": 1845.3222666666666,
+         "ns_split_quente": null,
+         "ns_simplify_frio": null,
+         "ns_simplify_quente": 785.3222666666667
+        },
+        {
+         "ns_split": 671.9889333333334,
+         "ns_simplify": 1431.9889333333333,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 84,
+         "tipo": "B",
+         "ordem_fases": "simplify>split",
+         "t_split_ns": 10200,
+         "t_simplify_ns": 21600,
+         "custo_ns": 120.166,
+         "ns_split_frio": null,
+         "ns_split_quente": 671.9889333333334,
+         "ns_simplify_frio": 1431.9889333333333,
+         "ns_simplify_quente": null
+        }
+       ],
+       "abl": [
+        {
+         "ns_split": 1898.6555999999998,
+         "ns_simplify": 911.9889333333334,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 84,
+         "tipo": "A",
+         "ordem_fases": "split>simplify",
+         "t_split_ns": 28600,
+         "t_simplify_ns": 13800,
+         "custo_ns": 120.166,
+         "ns_split_frio": 1898.6555999999998,
+         "ns_split_quente": null,
+         "ns_simplify_frio": null,
+         "ns_simplify_quente": 911.9889333333334
+        },
+        {
+         "ns_split": 811.9889333333334,
+         "ns_simplify": 1805.3222666666666,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 84,
+         "tipo": "B",
+         "ordem_fases": "simplify>split",
+         "t_split_ns": 12300,
+         "t_simplify_ns": 27200,
+         "custo_ns": 120.166,
+         "ns_split_frio": null,
+         "ns_split_quente": 811.9889333333334,
+         "ns_simplify_frio": 1805.3222666666666,
+         "ns_simplify_quente": null
+        }
+       ],
+       "fria": {
+        "ns_split": 4298.6556,
+        "ns_simplify": 1778.6555999999998,
+        "ok": true,
+        "k_efetivo": 15,
+        "recusados": 0,
+        "crescimento_F": 84,
+        "tipo": "A",
+        "ordem_fases": "split>simplify",
+        "t_split_ns": 64600,
+        "t_simplify_ns": 26800,
+        "custo_ns": 120.166,
+        "ns_split_frio": 4298.6556,
+        "ns_split_quente": null,
+        "ns_simplify_frio": 1778.6555999999998,
+        "ns_simplify_quente": null
+       }
+      }
+     },
+     {
+      "k_efetivo": 15,
+      "ok": true,
+      "normal": {
+       "ns_split": 1211.9889333333333,
+       "ns_simplify": 1205.3222666666666,
+       "ns_split_frio": 1678.6555999999998,
+       "ns_split_quente": 745.3222666666667,
+       "ns_simplify_frio": 1578.6555999999998,
+       "ns_simplify_quente": 831.9889333333334
+      },
+      "abl": {
+       "ns_split": 1241.9889333333333,
+       "ns_simplify": 1221.9889333333333,
+       "ns_split_frio": 1685.3222666666666,
+       "ns_split_quente": 798.6556,
+       "ns_simplify_frio": 1585.3222666666666,
+       "ns_simplify_quente": 858.6556
+      },
+      "fria": {
+       "ns_split": 1985.3222666666666,
+       "ns_simplify": 1498.6555999999998,
+       "ns_split_frio": 1985.3222666666666,
+       "ns_split_quente": null,
+       "ns_simplify_frio": 1498.6555999999998,
+       "ns_simplify_quente": null
+      },
+      "bruto": {
+       "normal": [
+        {
+         "ns_split": 745.3222666666667,
+         "ns_simplify": 1578.6555999999998,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 83,
+         "tipo": "B",
+         "ordem_fases": "simplify>split",
+         "t_split_ns": 11300,
+         "t_simplify_ns": 23800,
+         "custo_ns": 120.166,
+         "ns_split_frio": null,
+         "ns_split_quente": 745.3222666666667,
+         "ns_simplify_frio": 1578.6555999999998,
+         "ns_simplify_quente": null
+        },
+        {
+         "ns_split": 1678.6555999999998,
+         "ns_simplify": 831.9889333333334,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 83,
+         "tipo": "A",
+         "ordem_fases": "split>simplify",
+         "t_split_ns": 25300,
+         "t_simplify_ns": 12600,
+         "custo_ns": 120.166,
+         "ns_split_frio": 1678.6555999999998,
+         "ns_split_quente": null,
+         "ns_simplify_frio": null,
+         "ns_simplify_quente": 831.9889333333334
+        }
+       ],
+       "abl": [
+        {
+         "ns_split": 1685.3222666666666,
+         "ns_simplify": 858.6556,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 83,
+         "tipo": "A",
+         "ordem_fases": "split>simplify",
+         "t_split_ns": 25400,
+         "t_simplify_ns": 13000,
+         "custo_ns": 120.166,
+         "ns_split_frio": 1685.3222666666666,
+         "ns_split_quente": null,
+         "ns_simplify_frio": null,
+         "ns_simplify_quente": 858.6556
+        },
+        {
+         "ns_split": 798.6556,
+         "ns_simplify": 1585.3222666666666,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 83,
+         "tipo": "B",
+         "ordem_fases": "simplify>split",
+         "t_split_ns": 12100,
+         "t_simplify_ns": 23900,
+         "custo_ns": 120.166,
+         "ns_split_frio": null,
+         "ns_split_quente": 798.6556,
+         "ns_simplify_frio": 1585.3222666666666,
+         "ns_simplify_quente": null
+        }
+       ],
+       "fria": {
+        "ns_split": 1985.3222666666666,
+        "ns_simplify": 1498.6555999999998,
+        "ok": true,
+        "k_efetivo": 15,
+        "recusados": 0,
+        "crescimento_F": 83,
+        "tipo": "A",
+        "ordem_fases": "split>simplify",
+        "t_split_ns": 29900,
+        "t_simplify_ns": 22600,
+        "custo_ns": 120.166,
+        "ns_split_frio": 1985.3222666666666,
+        "ns_split_quente": null,
+        "ns_simplify_frio": 1498.6555999999998,
+        "ns_simplify_quente": null
+       }
+      }
+     }
+    ],
+    "estrutural": {
+     "split": {
+      "media": 16.466666666666665,
+      "max": 18,
+      "min": 16,
+      "n": 15
+     },
+     "simplify": {
+      "media": 36.46666666666667,
+      "max": 38,
+      "min": 36,
+      "n": 15
+     },
+     "k_efetivo": 15
+    }
+   },
+   {
+    "N": 545,
+    "bytes_F": 8288,
+    "slots": 1024,
+    "carga": 0.5322265625,
+    "hist_escalas": {
+     "3": 479
+    },
+    "prof_max": 3,
+    "prof_media": 3.0,
+    "estagio": 2,
+    "nivel": 3,
+    "ops_feitas": 139,
+    "ops_forcadas": 0,
+    "parcial": false,
+    "esgotado": false,
+    "t_construcao_s": 0.0008752000285312533,
+    "rss": 367656960,
+    "lotes": [
+     {
+      "k_efetivo": 15,
+      "ok": true,
+      "normal": {
+       "ns_split": 1218.6556,
+       "ns_simplify": 1151.9889333333333,
+       "ns_split_frio": 1745.3222666666666,
+       "ns_split_quente": 691.9889333333334,
+       "ns_simplify_frio": 1531.9889333333333,
+       "ns_simplify_quente": 771.9889333333334
+      },
+      "abl": {
+       "ns_split": 1138.6556,
+       "ns_simplify": 1235.3222666666666,
+       "ns_split_frio": 1638.6555999999998,
+       "ns_split_quente": 638.6556,
+       "ns_simplify_frio": 1551.9889333333333,
+       "ns_simplify_quente": 918.6556
+      },
+      "fria": {
+       "ns_split": 1691.9889333333333,
+       "ns_simplify": 1631.9889333333333,
+       "ns_split_frio": 1691.9889333333333,
+       "ns_split_quente": null,
+       "ns_simplify_frio": 1631.9889333333333,
+       "ns_simplify_quente": null
+      },
+      "bruto": {
+       "normal": [
+        {
+         "ns_split": 1745.3222666666666,
+         "ns_simplify": 771.9889333333334,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 88,
+         "tipo": "A",
+         "ordem_fases": "split>simplify",
+         "t_split_ns": 26300,
+         "t_simplify_ns": 11700,
+         "custo_ns": 120.166,
+         "ns_split_frio": 1745.3222666666666,
+         "ns_split_quente": null,
+         "ns_simplify_frio": null,
+         "ns_simplify_quente": 771.9889333333334
+        },
+        {
+         "ns_split": 691.9889333333334,
+         "ns_simplify": 1531.9889333333333,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 88,
+         "tipo": "B",
+         "ordem_fases": "simplify>split",
+         "t_split_ns": 10500,
+         "t_simplify_ns": 23100,
+         "custo_ns": 120.166,
+         "ns_split_frio": null,
+         "ns_split_quente": 691.9889333333334,
+         "ns_simplify_frio": 1531.9889333333333,
+         "ns_simplify_quente": null
+        }
+       ],
+       "abl": [
+        {
+         "ns_split": 638.6556,
+         "ns_simplify": 1551.9889333333333,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 88,
+         "tipo": "B",
+         "ordem_fases": "simplify>split",
+         "t_split_ns": 9700,
+         "t_simplify_ns": 23400,
+         "custo_ns": 120.166,
+         "ns_split_frio": null,
+         "ns_split_quente": 638.6556,
+         "ns_simplify_frio": 1551.9889333333333,
+         "ns_simplify_quente": null
+        },
+        {
+         "ns_split": 1638.6555999999998,
+         "ns_simplify": 918.6556,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 88,
+         "tipo": "A",
+         "ordem_fases": "split>simplify",
+         "t_split_ns": 24700,
+         "t_simplify_ns": 13900,
+         "custo_ns": 120.166,
+         "ns_split_frio": 1638.6555999999998,
+         "ns_split_quente": null,
+         "ns_simplify_frio": null,
+         "ns_simplify_quente": 918.6556
+        }
+       ],
+       "fria": {
+        "ns_split": 1691.9889333333333,
+        "ns_simplify": 1631.9889333333333,
+        "ok": true,
+        "k_efetivo": 15,
+        "recusados": 0,
+        "crescimento_F": 88,
+        "tipo": "A",
+        "ordem_fases": "split>simplify",
+        "t_split_ns": 25500,
+        "t_simplify_ns": 24600,
+        "custo_ns": 120.166,
+        "ns_split_frio": 1691.9889333333333,
+        "ns_split_quente": null,
+        "ns_simplify_frio": 1631.9889333333333,
+        "ns_simplify_quente": null
+       }
+      }
+     },
+     {
+      "k_efetivo": 15,
+      "ok": true,
+      "normal": {
+       "ns_split": 1421.9889333333333,
+       "ns_simplify": 1251.9889333333333,
+       "ns_split_frio": 2151.988933333333,
+       "ns_split_quente": 691.9889333333334,
+       "ns_simplify_frio": 1551.9889333333333,
+       "ns_simplify_quente": 951.9889333333334
+      },
+      "abl": {
+       "ns_split": 1238.6556,
+       "ns_simplify": 1111.9889333333333,
+       "ns_split_frio": 1765.3222666666666,
+       "ns_split_quente": 711.9889333333334,
+       "ns_simplify_frio": 1405.3222666666666,
+       "ns_simplify_quente": 818.6556
+      },
+      "fria": {
+       "ns_split": 1838.6555999999998,
+       "ns_simplify": 1725.3222666666666,
+       "ns_split_frio": 1838.6555999999998,
+       "ns_split_quente": null,
+       "ns_simplify_frio": 1725.3222666666666,
+       "ns_simplify_quente": null
+      },
+      "bruto": {
+       "normal": [
+        {
+         "ns_split": 2151.988933333333,
+         "ns_simplify": 951.9889333333334,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 90,
+         "tipo": "A",
+         "ordem_fases": "split>simplify",
+         "t_split_ns": 32400,
+         "t_simplify_ns": 14400,
+         "custo_ns": 120.166,
+         "ns_split_frio": 2151.988933333333,
+         "ns_split_quente": null,
+         "ns_simplify_frio": null,
+         "ns_simplify_quente": 951.9889333333334
+        },
+        {
+         "ns_split": 691.9889333333334,
+         "ns_simplify": 1551.9889333333333,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 90,
+         "tipo": "B",
+         "ordem_fases": "simplify>split",
+         "t_split_ns": 10500,
+         "t_simplify_ns": 23400,
+         "custo_ns": 120.166,
+         "ns_split_frio": null,
+         "ns_split_quente": 691.9889333333334,
+         "ns_simplify_frio": 1551.9889333333333,
+         "ns_simplify_quente": null
+        }
+       ],
+       "abl": [
+        {
+         "ns_split": 711.9889333333334,
+         "ns_simplify": 1405.3222666666666,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 90,
+         "tipo": "B",
+         "ordem_fases": "simplify>split",
+         "t_split_ns": 10800,
+         "t_simplify_ns": 21200,
+         "custo_ns": 120.166,
+         "ns_split_frio": null,
+         "ns_split_quente": 711.9889333333334,
+         "ns_simplify_frio": 1405.3222666666666,
+         "ns_simplify_quente": null
+        },
+        {
+         "ns_split": 1765.3222666666666,
+         "ns_simplify": 818.6556,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 90,
+         "tipo": "A",
+         "ordem_fases": "split>simplify",
+         "t_split_ns": 26600,
+         "t_simplify_ns": 12400,
+         "custo_ns": 120.166,
+         "ns_split_frio": 1765.3222666666666,
+         "ns_split_quente": null,
+         "ns_simplify_frio": null,
+         "ns_simplify_quente": 818.6556
+        }
+       ],
+       "fria": {
+        "ns_split": 1838.6555999999998,
+        "ns_simplify": 1725.3222666666666,
+        "ok": true,
+        "k_efetivo": 15,
+        "recusados": 0,
+        "crescimento_F": 90,
+        "tipo": "A",
+        "ordem_fases": "split>simplify",
+        "t_split_ns": 27700,
+        "t_simplify_ns": 26000,
+        "custo_ns": 120.166,
+        "ns_split_frio": 1838.6555999999998,
+        "ns_split_quente": null,
+        "ns_simplify_frio": 1725.3222666666666,
+        "ns_simplify_quente": null
+       }
+      }
+     }
+    ],
+    "estrutural": {
+     "split": {
+      "media": 16.066666666666666,
+      "max": 17,
+      "min": 16,
+      "n": 15
+     },
+     "simplify": {
+      "media": 36.06666666666667,
+      "max": 37,
+      "min": 36,
+      "n": 15
+     },
+     "k_efetivo": 15
+    }
+   },
+   {
+    "N": 2103,
+    "bytes_F": 32864,
+    "slots": 4096,
+    "carga": 0.513427734375,
+    "hist_escalas": {
+     "4": 1993
+    },
+    "prof_max": 4,
+    "prof_media": 4.0,
+    "estagio": 3,
+    "nivel": 4,
+    "ops_feitas": 545,
+    "ops_forcadas": 0,
+    "parcial": false,
+    "esgotado": false,
+    "t_construcao_s": 0.0037460000021383166,
+    "rss": 367792128,
+    "lotes": [
+     {
+      "k_efetivo": 15,
+      "ok": true,
+      "normal": {
+       "ns_split": 3151.988933333333,
+       "ns_simplify": 1788.6556,
+       "ns_split_frio": 5511.988933333333,
+       "ns_split_quente": 791.9889333333334,
+       "ns_simplify_frio": 2311.9889333333335,
+       "ns_simplify_quente": 1265.3222666666666
+      },
+      "abl": {
+       "ns_split": 1378.6556,
+       "ns_simplify": 1628.6556,
+       "ns_split_frio": 1918.6555999999998,
+       "ns_split_quente": 838.6556,
+       "ns_simplify_frio": 2278.6556,
+       "ns_simplify_quente": 978.6556
+      },
+      "fria": {
+       "ns_split": 4338.6556,
+       "ns_simplify": 2278.6556,
+       "ns_split_frio": 4338.6556,
+       "ns_split_quente": null,
+       "ns_simplify_frio": 2278.6556,
+       "ns_simplify_quente": null
+      },
+      "bruto": {
+       "normal": [
+        {
+         "ns_split": 791.9889333333334,
+         "ns_simplify": 2311.9889333333335,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 90,
+         "tipo": "B",
+         "ordem_fases": "simplify>split",
+         "t_split_ns": 12000,
+         "t_simplify_ns": 34800,
+         "custo_ns": 120.166,
+         "ns_split_frio": null,
+         "ns_split_quente": 791.9889333333334,
+         "ns_simplify_frio": 2311.9889333333335,
+         "ns_simplify_quente": null
+        },
+        {
+         "ns_split": 5511.988933333333,
+         "ns_simplify": 1265.3222666666666,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 90,
+         "tipo": "A",
+         "ordem_fases": "split>simplify",
+         "t_split_ns": 82800,
+         "t_simplify_ns": 19100,
+         "custo_ns": 120.166,
+         "ns_split_frio": 5511.988933333333,
+         "ns_split_quente": null,
+         "ns_simplify_frio": null,
+         "ns_simplify_quente": 1265.3222666666666
+        }
+       ],
+       "abl": [
+        {
+         "ns_split": 1918.6555999999998,
+         "ns_simplify": 978.6556,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 90,
+         "tipo": "A",
+         "ordem_fases": "split>simplify",
+         "t_split_ns": 28900,
+         "t_simplify_ns": 14800,
+         "custo_ns": 120.166,
+         "ns_split_frio": 1918.6555999999998,
+         "ns_split_quente": null,
+         "ns_simplify_frio": null,
+         "ns_simplify_quente": 978.6556
+        },
+        {
+         "ns_split": 838.6556,
+         "ns_simplify": 2278.6556,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 90,
+         "tipo": "B",
+         "ordem_fases": "simplify>split",
+         "t_split_ns": 12700,
+         "t_simplify_ns": 34300,
+         "custo_ns": 120.166,
+         "ns_split_frio": null,
+         "ns_split_quente": 838.6556,
+         "ns_simplify_frio": 2278.6556,
+         "ns_simplify_quente": null
+        }
+       ],
+       "fria": {
+        "ns_split": 4338.6556,
+        "ns_simplify": 2278.6556,
+        "ok": true,
+        "k_efetivo": 15,
+        "recusados": 0,
+        "crescimento_F": 90,
+        "tipo": "A",
+        "ordem_fases": "split>simplify",
+        "t_split_ns": 65200,
+        "t_simplify_ns": 34300,
+        "custo_ns": 120.166,
+        "ns_split_frio": 4338.6556,
+        "ns_split_quente": null,
+        "ns_simplify_frio": 2278.6556,
+        "ns_simplify_quente": null
+       }
+      }
+     },
+     {
+      "k_efetivo": 15,
+      "ok": true,
+      "normal": {
+       "ns_split": 1615.3222666666668,
+       "ns_simplify": 2311.9889333333335,
+       "ns_split_frio": 2218.6556,
+       "ns_split_quente": 1011.9889333333334,
+       "ns_simplify_frio": 3671.9889333333335,
+       "ns_simplify_quente": 951.9889333333334
+      },
+      "abl": {
+       "ns_split": 3268.6556,
+       "ns_simplify": 1581.9889333333333,
+       "ns_split_frio": 5691.988933333333,
+       "ns_split_quente": 845.3222666666667,
+       "ns_simplify_frio": 2011.9889333333333,
+       "ns_simplify_quente": 1151.9889333333333
+      },
+      "fria": {
+       "ns_split": 1958.6555999999998,
+       "ns_simplify": 1818.6555999999998,
+       "ns_split_frio": 1958.6555999999998,
+       "ns_split_quente": null,
+       "ns_simplify_frio": 1818.6555999999998,
+       "ns_simplify_quente": null
+      },
+      "bruto": {
+       "normal": [
+        {
+         "ns_split": 1011.9889333333334,
+         "ns_simplify": 3671.9889333333335,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 90,
+         "tipo": "B",
+         "ordem_fases": "simplify>split",
+         "t_split_ns": 15300,
+         "t_simplify_ns": 55200,
+         "custo_ns": 120.166,
+         "ns_split_frio": null,
+         "ns_split_quente": 1011.9889333333334,
+         "ns_simplify_frio": 3671.9889333333335,
+         "ns_simplify_quente": null
+        },
+        {
+         "ns_split": 2218.6556,
+         "ns_simplify": 951.9889333333334,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 90,
+         "tipo": "A",
+         "ordem_fases": "split>simplify",
+         "t_split_ns": 33400,
+         "t_simplify_ns": 14400,
+         "custo_ns": 120.166,
+         "ns_split_frio": 2218.6556,
+         "ns_split_quente": null,
+         "ns_simplify_frio": null,
+         "ns_simplify_quente": 951.9889333333334
+        }
+       ],
+       "abl": [
+        {
+         "ns_split": 845.3222666666667,
+         "ns_simplify": 2011.9889333333333,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 90,
+         "tipo": "B",
+         "ordem_fases": "simplify>split",
+         "t_split_ns": 12800,
+         "t_simplify_ns": 30300,
+         "custo_ns": 120.166,
+         "ns_split_frio": null,
+         "ns_split_quente": 845.3222666666667,
+         "ns_simplify_frio": 2011.9889333333333,
+         "ns_simplify_quente": null
+        },
+        {
+         "ns_split": 5691.988933333333,
+         "ns_simplify": 1151.9889333333333,
+         "ok": true,
+         "k_efetivo": 15,
+         "recusados": 0,
+         "crescimento_F": 90,
+         "tipo": "A",
+         "ordem_fases": "split>simplify",
+         "t_split_ns": 85500,
+         "t_simplify_ns": 17400,
+         "custo_ns": 120.166,
+         "ns_split_frio": 5691.988933333333,
+         "ns_split_quente": null,
+         "ns_simplify_frio": null,
+         "ns_simplify_quente": 1151.9889333333333
+        }
+       ],
+       "fria": {
+        "ns_split": 1958.6555999999998,
+        "ns_simplify": 1818.6555999999998,
+        "ok": true,
+        "k_efetivo": 15,
+        "recusados": 0,
+        "crescimento_F": 90,
+        "tipo": "A",
+        "ordem_fases": "split>simplify",
+        "t_split_ns": 29500,
+        "t_simplify_ns": 27400,
+        "custo_ns": 120.166,
+        "ns_split_frio": 1958.6555999999998,
+        "ns_split_quente": null,
+        "ns_simplify_frio": 1818.6555999999998,
+        "ns_simplify_quente": null
+       }
+      }
+     }
+    ],
+    "estrutural": {
+     "split": {
+      "media": 16.0,
+      "max": 16,
+      "min": 16,
+      "n": 15
+     },
+     "simplify": {
+      "media": 36.0,
+      "max": 36,
+      "min": 36,
+      "n": 15
+     },
+     "k_efetivo": 15
+    }
+   }
+  ]
+ }
+}

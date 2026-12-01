@@ -1,0 +1,623 @@
+{
+ "ambiente": {
+  "data": "2026-11-30T23:28:41-03:00",
+  "python": "3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]",
+  "implementacao": "CPython",
+  "so": "Windows-11-10.0.26200-SP0",
+  "maquina": "AMD64",
+  "processador": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+  "cpus": 16,
+  "numpy": "2.5.5",
+  "numba": null,
+  "llvmlite": null,
+  "pympler": null,
+  "gc_limiares": [
+   2000,
+   10,
+   10
+  ],
+  "carga_media_1_5_15min": null,
+  "sha1_arquivos": {
+   "__init__.py": "7cdb485634b212fa20dbf61f258cc7805b840a6b",
+   "pontilhada.py": "1ed420d13db480328fc8fc5fe214b7d2a6684971",
+   "slots.py": "3f4e5a6ab94c9b8c9898781f747f3f00b542cd74",
+   "byte.py": "e8e85441fc902f6da9b33c03a446b0c22a91f7a6",
+   "chave_inteira.py": "9dd2cc37680cf05e66ca0f46789fb22cc9ebac1c",
+   "chave_float.py": "132ee769373085fe7904cfc363ff8cca71a461a3",
+   "ordenada.py": "39e2243adea32d920052dc1ba826587688818059",
+   "crescimento.py": "6c7621886c86bfd854909a97e5716cd1c4aec8c1",
+   "configuracao.py": "e12ba524a8a614635781e132d31865be3a2e10fd",
+   "memoria.py": "f9b2a7e58e04a08c973f76edc4964fc6f24ea2d7",
+   "e1_ciclo.py": "18e101472529aa69884ff4d45134bed74f2c0a11"
+  }
+ },
+ "dados": {
+  "meta": {
+   "config": {
+    "classe": "slots",
+    "N_base": 2,
+    "R": 8,
+    "L": 1.0,
+    "regime": "U",
+    "n_estagios": 4,
+    "max_ops": 20000,
+    "alvos_N": null,
+    "avanca_nivel": true,
+    "balancear": true,
+    "passadas_balanco": 4,
+    "ordem_candidatos": "aleatoria",
+    "kappa": 1.5,
+    "foco_modo": "centro",
+    "nivel_uniforme_antes_do_foco": 5,
+    "m": 2,
+    "k": 15,
+    "aquecimento": 1,
+    "gc_modo": "off",
+    "estrato": "hex",
+    "nivel_controle": 4,
+    "k_min_borda": 8,
+    "k_acessos": 50,
+    "variante_cache_fria": false,
+    "ablacao_lattice": false,
+    "ckpt_ops": 0,
+    "rastreia_memoria": true,
+    "log_dobrado": false,
+    "buffer_cache_mb": 128,
+    "aa_modo": "isolado",
+    "aa_N": null,
+    "ordem": "subida",
+    "estagio_unico": null,
+    "modo": "tempo",
+    "exec_id": 0,
+    "n_exec": 1,
+    "semente": 12345,
+    "limite_ram_gb": 6.0,
+    "saida": "C:\\Users\\jgkon\\Documents\\projects-programa\\Simplifica\u00e7\u00e3o de malhas hexagonais em uma representa\u00e7\u00e3o concisa- regra de rede, corretude e custo da cloud\\resultados\\rapida",
+    "tag": "Q",
+    "piloto": false
+   },
+   "parcial": false,
+   "motivo_parada": null,
+   "ok_final": true,
+   "recusados": 0,
+   "t_total_s": 0.15366554260253906,
+   "bytes_log_final": 12352
+  },
+  "subida": [
+   {
+    "N": 43,
+    "bytes_F": 2264,
+    "slots": 128,
+    "carga": 0.3359375,
+    "hist_escalas": {
+     "1": 21
+    },
+    "prof_max": 1,
+    "prof_media": 1.0,
+    "estagio": 0,
+    "nivel": 1,
+    "ops_feitas": 8,
+    "ops_forcadas": 0,
+    "parcial": false,
+    "esgotado": false,
+    "t_construcao_s": 0.0001455999445170164,
+    "lotes_ns": [
+     [
+      8,
+      41731.424
+     ]
+    ],
+    "rss": 32129024
+   },
+   {
+    "N": 139,
+    "bytes_F": 4688,
+    "slots": 256,
+    "carga": 0.54296875,
+    "hist_escalas": {
+     "2": 117
+    },
+    "prof_max": 2,
+    "prof_media": 2.0,
+    "estagio": 1,
+    "nivel": 2,
+    "ops_feitas": 43,
+    "ops_forcadas": 0,
+    "parcial": false,
+    "esgotado": false,
+    "t_construcao_s": 0.00045709998812526464,
+    "lotes_ns": [
+     [
+      15,
+      68471.42
+     ],
+     [
+      15,
+      63771.42
+     ],
+     [
+      13,
+      53788.564
+     ]
+    ],
+    "rss": 32137216
+   },
+   {
+    "N": 545,
+    "bytes_F": 18512,
+    "slots": 1024,
+    "carga": 0.5322265625,
+    "hist_escalas": {
+     "3": 479
+    },
+    "prof_max": 3,
+    "prof_media": 3.0,
+    "estagio": 2,
+    "nivel": 3,
+    "ops_feitas": 139,
+    "ops_forcadas": 0,
+    "parcial": false,
+    "esgotado": false,
+    "t_construcao_s": 0.0013827000511810184,
+    "lotes_ns": [
+     [
+      15,
+      82271.42
+     ],
+     [
+      15,
+      68071.42
+     ],
+     [
+      15,
+      82471.42
+     ],
+     [
+      15,
+      69971.42
+     ],
+     [
+      15,
+      76571.42
+     ],
+     [
+      15,
+      75471.42
+     ],
+     [
+      15,
+      91571.42
+     ],
+     [
+      15,
+      73271.42
+     ],
+     [
+      15,
+      74771.42
+     ],
+     [
+      4,
+      22065.712
+     ]
+    ],
+    "rss": 32149504
+   },
+   {
+    "N": 2103,
+    "bytes_F": 73808,
+    "slots": 4096,
+    "carga": 0.513427734375,
+    "hist_escalas": {
+     "4": 1993
+    },
+    "prof_max": 4,
+    "prof_media": 4.0,
+    "estagio": 3,
+    "nivel": 4,
+    "ops_feitas": 545,
+    "ops_forcadas": 0,
+    "parcial": false,
+    "esgotado": false,
+    "t_construcao_s": 0.005162599962204695,
+    "lotes_ns": [
+     [
+      15,
+      65071.42
+     ],
+     [
+      15,
+      101071.42
+     ],
+     [
+      15,
+      61271.42
+     ],
+     [
+      15,
+      62371.42
+     ],
+     [
+      15,
+      66471.42
+     ],
+     [
+      15,
+      66071.42
+     ],
+     [
+      15,
+      69171.42
+     ],
+     [
+      15,
+      69271.42
+     ],
+     [
+      15,
+      68471.42
+     ],
+     [
+      15,
+      68871.42
+     ],
+     [
+      15,
+      70871.42
+     ],
+     [
+      15,
+      132171.41999999998
+     ],
+     [
+      15,
+      65671.42
+     ],
+     [
+      15,
+      71971.42
+     ],
+     [
+      15,
+      71771.42
+     ],
+     [
+      15,
+      67071.42
+     ],
+     [
+      15,
+      72471.42
+     ],
+     [
+      15,
+      71071.42
+     ],
+     [
+      15,
+      71171.42
+     ],
+     [
+      15,
+      77371.42
+     ],
+     [
+      15,
+      76871.42
+     ],
+     [
+      15,
+      67671.42
+     ],
+     [
+      15,
+      71371.42
+     ],
+     [
+      15,
+      72971.42
+     ],
+     [
+      15,
+      73471.42
+     ],
+     [
+      15,
+      73771.42
+     ],
+     [
+      15,
+      71971.42
+     ],
+     [
+      15,
+      72171.42
+     ],
+     [
+      15,
+      67571.42
+     ],
+     [
+      15,
+      75271.42
+     ],
+     [
+      15,
+      76571.42
+     ],
+     [
+      15,
+      67971.42
+     ],
+     [
+      15,
+      77171.42
+     ],
+     [
+      15,
+      78571.42
+     ],
+     [
+      15,
+      74571.42
+     ],
+     [
+      15,
+      72571.42
+     ],
+     [
+      5,
+      26757.14
+     ]
+    ],
+    "rss": 32305152
+   }
+  ],
+  "descida": [
+   {
+    "estagio": 3,
+    "N_apos": 545,
+    "n_ops": 545,
+    "n_ops_forcadas": 0,
+    "lotes_ns": [
+     [
+      15,
+      128791.428
+     ],
+     [
+      15,
+      115591.428
+     ],
+     [
+      15,
+      112091.428
+     ],
+     [
+      15,
+      116791.428
+     ],
+     [
+      15,
+      114791.428
+     ],
+     [
+      15,
+      110491.428
+     ],
+     [
+      15,
+      107991.428
+     ],
+     [
+      15,
+      101191.428
+     ],
+     [
+      15,
+      98591.428
+     ],
+     [
+      15,
+      105791.428
+     ],
+     [
+      15,
+      103191.428
+     ],
+     [
+      15,
+      105391.428
+     ],
+     [
+      15,
+      103491.428
+     ],
+     [
+      15,
+      100091.428
+     ],
+     [
+      15,
+      97191.428
+     ],
+     [
+      15,
+      102591.428
+     ],
+     [
+      15,
+      109691.428
+     ],
+     [
+      15,
+      102991.428
+     ],
+     [
+      15,
+      109491.428
+     ],
+     [
+      15,
+      103891.428
+     ],
+     [
+      15,
+      119291.428
+     ],
+     [
+      15,
+      104691.428
+     ],
+     [
+      15,
+      112791.428
+     ],
+     [
+      15,
+      113591.428
+     ],
+     [
+      15,
+      106291.428
+     ],
+     [
+      15,
+      105591.428
+     ],
+     [
+      15,
+      118791.428
+     ],
+     [
+      15,
+      102591.428
+     ],
+     [
+      15,
+      156391.428
+     ],
+     [
+      15,
+      109491.428
+     ],
+     [
+      15,
+      107291.428
+     ],
+     [
+      15,
+      106591.428
+     ],
+     [
+      15,
+      106291.428
+     ],
+     [
+      15,
+      105491.428
+     ],
+     [
+      15,
+      104691.428
+     ],
+     [
+      15,
+      105391.428
+     ],
+     [
+      5,
+      38491.428
+     ]
+    ],
+    "lotes_ns_forcadas": [],
+    "N_antes": 2103
+   },
+   {
+    "estagio": 2,
+    "N_apos": 139,
+    "n_ops": 139,
+    "n_ops_forcadas": 0,
+    "lotes_ns": [
+     [
+      15,
+      108891.428
+     ],
+     [
+      15,
+      92491.428
+     ],
+     [
+      15,
+      111791.428
+     ],
+     [
+      15,
+      103191.428
+     ],
+     [
+      15,
+      112291.428
+     ],
+     [
+      15,
+      123591.428
+     ],
+     [
+      15,
+      103391.428
+     ],
+     [
+      15,
+      104691.428
+     ],
+     [
+      15,
+      97191.428
+     ],
+     [
+      4,
+      31991.428
+     ]
+    ],
+    "lotes_ns_forcadas": [],
+    "N_antes": 545
+   },
+   {
+    "estagio": 1,
+    "N_apos": 43,
+    "n_ops": 43,
+    "n_ops_forcadas": 0,
+    "lotes_ns": [
+     [
+      15,
+      87091.428
+     ],
+     [
+      15,
+      86491.428
+     ],
+     [
+      13,
+      77391.428
+     ]
+    ],
+    "lotes_ns_forcadas": [],
+    "N_antes": 139
+   },
+   {
+    "estagio": 0,
+    "N_apos": 8,
+    "n_ops": 8,
+    "n_ops_forcadas": 0,
+    "lotes_ns": [
+     [
+      8,
+      51991.428
+     ]
+    ],
+    "lotes_ns_forcadas": [],
+    "N_antes": 43
+   }
+  ]
+ }
+}

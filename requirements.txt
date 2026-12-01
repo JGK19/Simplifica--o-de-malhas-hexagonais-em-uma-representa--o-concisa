@@ -1,0 +1,3 @@
+# Opcional: só a classe Numba precisa (as outras seis e toda a análise usam apenas a biblioteca padrão).
+numpy
+numba

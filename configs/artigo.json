@@ -1,0 +1,21 @@
+{
+  "_comentario": "Campanha C5 do artigo (336 trabalhos, cerca de 9 horas numa maquina sem outra carga): 12 estagios de crescimento (de 43 a ~791 mil faces), 8 execucoes de tempo por classe (E2), 4 de split x simplify (E3), 4 de ciclo e memoria (E1) e 30 do controle A/A. Os valores abaixo sao os do artigo (alguns sao tambem os padroes do codigo). Uso: python -m malha_hex.experimentos.campanha campanha --config configs/artigo.json",
+  "preset": "parcial",
+  "n_estagios": 12,
+  "R": 16,
+  "R_exec": 8,
+  "n_exec3": 4,
+  "n_exec1": 4,
+  "n_exec_aa": 30,
+  "m": 5,
+  "k": 100,
+  "k_acessos": 2000,
+  "aquecimento": 1,
+  "nivel_controle": 4,
+  "gc_modo": "off",
+  "buffer_cache_mb": 128,
+  "semente": 12345,
+  "semente_ordem": 2024,
+  "saida": "resultados/C5",
+  "tag": "C5"
+}
