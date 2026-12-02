@@ -31,7 +31,7 @@ ALFA = 0.05
 
 def achar(pasta, padrao):
     """Arquivos que casam com `padrao` em `pasta` ou em suas subpastas diretas (resultados organizados em
-    pastas, ou organizacao plana); ignora subpastas que comecam com "_" (configs de campanhas antigas)."""
+    pastas, ou organizacao plana); ignora subpastas auxiliares que comecam com "_"."""
     return sorted(set(glob.glob(os.path.join(pasta, padrao))
                       + [a for a in glob.glob(os.path.join(pasta, "*", padrao))
                          if not os.path.basename(os.path.dirname(a)).startswith("_")]))

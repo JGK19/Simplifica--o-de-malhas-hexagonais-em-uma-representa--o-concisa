@@ -43,4 +43,4 @@ Dentro de `corretude/executar.py` os experimentos têm letra interna; o arquivo 
 
 ## Campos de dados com o nome "fase"
 
-`fase` (checkpoint de memória do E1: `base`, `subida`, `descida`) e `ordem_fases` (ordem split/simplify de um lote) são **campos dos JSON** e foram mantidos para que os leitores continuem funcionando. Não têm relação com as "fases" do projeto.
+`fase` (checkpoint de memória do E1: `base`, `subida`, `descida`) e `ordem_fases` (ordem split/simplify de um lote) são **campos dos JSON** e são lidos pela análise.
